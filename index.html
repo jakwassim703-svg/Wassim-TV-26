@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WASSIM TV | الموقع الرسمي للتحميل</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #ff3c3c;
+            --main-gradient: linear-gradient(135deg, #ff3c3c 0%, #7d0000 100%);
+            --dark-bg: #080a10;
+            --glass-bg: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* دوائر مضيئة في الخلفية */
+        body::before, body::after {
+            content: '';
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: var(--main-color);
+            filter: blur(150px);
+            opacity: 0.15;
+            z-index: -1;
+        }
+        body::before { top: -100px; left: -100px; }
+        body::after { bottom: -100px; right: -100px; }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            padding: 20px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .main-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--border);
+            border-radius: 40px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.5);
+        }
+
+        .logo-box {
+            margin-bottom: 25px;
+        }
+
+        .logo-icon {
+            font-size: 4rem;
+            background: var(--main-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255,60,60,0.3));
+        }
+
+        .app-name {
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: -1px;
+            margin-top: 10px;
+            background: linear-gradient(to bottom, #fff, #aaa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(46, 213, 115, 0.1);
+            color: #2ed573;
+            padding: 6px 15px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .status i { font-size: 0.6rem; }
+
+        .description {
+            color: #a0aec0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 35px;
+        }
+
+        .download-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: var(--main-gradient);
+            color: white;
+            text-decoration: none;
+            padding: 22px;
+            border-radius: 25px;
+            font-size: 1.3rem;
+            font-weight: 800;
+            transition: all 0.3s ease;
+            box-shadow: 0 15px 35px rgba(255, 60, 60, 0.3);
+        }
+
+        .download-btn:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 45px rgba(255, 60, 60, 0.5);
+        }
+
+        .steps-container {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            border-top: 1px solid var(--border);
+            padding-top: 25px;
+        }
+
+        .step-item {
+            text-align: center;
+        }
+
+        .step-item i {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--main-color);
+            font-size: 1.2rem;
+        }
+
+        .step-item span {
+            font-size: 0.7rem;
+            color: #718096;
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #4a5568;
+            font-size: 0.8rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* للهواتف الصغيرة */
+        @media (max-width: 380px) {
+            .app-name { font-size: 2rem; }
+            .download-btn { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="main-card">
+            <div class="logo-box">
+                <i class="fas fa-tv logo-icon"></i>
+                <h1 class="app-name">WASSIM TV</h1>
+            </div>
+
+            <div class="status">
+                <i class="fas fa-circle"></i> متاح الآن للتحميل
+            </div>
+
+            <p class="description">
+                التطبيق الأقوى لمتابعة البث المباشر والأفلام. جودة 4K، بدون إعلانات مزعجة، وتحديثات يومية.
+            </p>
+
+            <a href="https://www.mediafire.com/file/4rhdqcvknxutdil/app3873379-zwhfvp+(2).apk/file" class="download-btn">
+                <i class="fab fa-android"></i>
+                تحميل APK مباشر
+            </a>
+
+            <div class="steps-container">
+                <div class="step-item">
+                    <i class="fas fa-download"></i>
+                    <span>1. تحميل</span>
+                </div>
+                <div class="step-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>2. تثبيت</span>
+                </div>
+                <div class="step-item">
+                    <i class="fas fa-smile-beam"></i>
+                    <span>3. استمتع</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 WASSIM TV Official Website</p>
+        </footer>
+    </div>
+
+</body>
+</html>
